@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> SITE RESPONSIVE </title>
+
+    <link rel="icon" type="image/x-icon" href="./favicon.jpg">
+
+    <!-- FONTAWASOME CDN LINK-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- box icons links -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel="'stylesheet'">
+
+    <!-- remix icons link-->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Mystery+Quest&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rochester&family=Rubik+Iso&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+
+
+
+
+    <!-- SWIPER-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+
+
+    <!-- CUSTUMER CSS FILE LINKS-->
+    <link rel="stylesheet" href="../CSS/estilos.css">
+    <link rel="stylesheet" href="../CSS/lightbox.min.css">
+
+
+</head>
+
+<body>
+    <header class="logo">
+        <a href="#à" class="brand"> <img src="../assets/images/logo.gif" alt="Logo">Travel</a>
+        <div class="menu-btn"></div>
+        <div class="navigation">
+            <div class="navigation-items">
+                <a href="../index.html" class="index">Home</a>
+                <a href="../views/Sobre.html" class="sobre">Sobre</a>
+                <a href="../views/Producto.html" class="producto">Galeria</a>
+                <a href="../views/Presupuesto.html" class="active">Presupuesto</a>
+                <a href="../views/Contacto.html" class="contact">Contacto</a>
+
+            </div>
+        </div>
+
+    </header>
+    <section class="presupuesto">
+        <div class="title">
+            <h1> Presupuesto</h1>
+        </div>
+
+        <form id="formularioPresupuesto" novalidate>
+            <fieldset>
+                <legend>Datos de contacto</legend>
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" required maxlength="15">
+                <div class="error-mensaje" id="error-nombre"></div>
+
+                <label for="apellidos">Apellidos:</label>
+                <input type="text" id="apellidos" required maxlength="40">
+                <div class="error-mensaje" id="error-apellidos"></div>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" required pattern="\d{9}">
+                <div class="error-mensaje" id="error-telefono"></div>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" required>
+                <div class="error-mensaje" id="error-email"></div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Detalles del Presupuesto</legend>
+
+                <label for="producto">Producto:</label>
+                <select id="producto">
+                    <option value="100">Producto A - 100€</option>
+                    <option value="200">Producto B - 200€</option>
+                    <option value="300">Producto C - 300€</option>
+                </select>
+
+                <label for="plazo">Plazo de entrega (días):</label>
+                <input type="number" id="plazo" min="0" value="0">
+                <div class="error-mensaje" id="error-plazo"></div>
+                <small>Recargo por urgencia: 10% si el plazo es menor a 10 días.</small>
+
+                <fieldset>
+                    <legend>Extras:</legend><br>
+                    <label class="checkbox-label"><input type="checkbox" name="extra" class="extra" value="25"> Embalaje especial (+25€)</label><br>
+                    <label class="checkbox-label"><input type="checkbox" name="extra" class="extra" value="50"> Seguro adicional (+50€)</label><br>
+                    <label class="checkbox-label"><input type="checkbox" name="extra" class="extra" value="75"> Entrega urgente (+75€)</label><br>
+                </fieldset>
+
+                <label for="presupuestoFinal">Presupuesto total:</label><br>
+                <input type="text" id="presupuestoFinal" readonly value="0 €">
+            </fieldset>
+
+            <fieldset>
+                <legend>Condiciones y envío</legend>
+                <label class="checkbox-label"><input type="checkbox" id="condiciones" required> Acepto las condiciones de privacidad</label><br>
+                <div class="error-mensaje" id="error-condiciones"></div>
+                <button type="submit">Enviar</button>
+                <button type="reset">Resetear</button>
+            </fieldset>
+        </form>
+
+
+
+    </section>
+
+
+
+
+ <!--Pie de página donde encontramos iconos y enlaces para páginas de redes sociales-->
+    <footer>
+        <div class="footerContainer">
+            <div class="socialIcons">
+                <a href="https://www.facebook.com/marildam.mark"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@dashurianukshuhetkurre9533"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footerBotton">
+            <p> Copyright &copy;2025: Done by Daniel</p>
+            <a href="https://www.bankofengland.co.uk/legal"><i class=""> legal</i></a> and <a
+                href="https://www.bankofengland.co.uk/legal/privacy"><i class=""> privacy</i></a>
+
+        </div>
+
+
+    </footer>
+
+
+
+
+
+
+
+
+
+    <!--- COSTUMER JS FILE  LINKS-->
+
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.30.1/moment.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="../JS/lightbox-plus-jquery.min.js"></script>
+
+    <script >
+        // PRESUPUESTO
+document.addEventListener('DOMContentLoaded', function() {
+
+  // Seleccionar todos los elementos del formulario que necesitamos
+  const formulario = document.getElementById('formularioPresupuesto');
+  const inputs = document.querySelectorAll('#formularioPresupuesto input, #formularioPresupuesto select');
+  const presupuestoFinalInput = document.getElementById('presupuestoFinal');
+
+  // Función para calcular el presupuesto total
+  const calcularPresupuesto = () => {
+    let total = 0;
+
+    // 1. Obtener el valor del producto seleccionado
+    const productoSelect = document.getElementById('producto');
+    total += parseInt(productoSelect.value, 10);
+
+    // 2. Obtener el valor de los extras seleccionados
+    const extrasCheckboxes = document.querySelectorAll('.extra:checked');
+    extrasCheckboxes.forEach(extra => {
+      total += parseInt(extra.value, 10);
+    });
+
+    // 3. Aplicar recargo por plazo de entrega urgente
+    const plazoInput = document.getElementById('plazo');
+    const diasPlazo = parseInt(plazoInput.value, 10);
+    if (diasPlazo > 0 && diasPlazo < 10) {
+      const recargo = total * 0.10; // Recargo del 10%
+      total += recargo;
+    }
+
+    // Formatear y mostrar el resultado final
+    presupuestoFinalInput.value = `${total.toFixed(2)} €`;
+  };
+
+  // Función para validar un campo individualmente
+  const validarCampo = (campo) => {
+    const errorDiv = document.getElementById(`error-${campo.id}`);
+    let mensajeError = '';
+
+    if (!campo.checkValidity()) {
+      if (campo.validity.valueMissing) {
+        mensajeError = 'Este campo es obligatorio.';
+      } else if (campo.type === 'email' && campo.validity.typeMismatch) {
+        mensajeError = 'Por favor, introduce un correo electrónico válido.';
+      } else if (campo.type === 'tel' && campo.validity.patternMismatch) {
+        mensajeError = 'El teléfono debe tener 9 dígitos.';
+      } else if (campo.type === 'number' && (campo.validity.rangeUnderflow || campo.validity.rangeOverflow)) {
+        mensajeError = 'El valor está fuera del rango permitido.';
+      }
+    }
+
+    errorDiv.textContent = mensajeError;
+    return campo.checkValidity();
+  };
+
+  // Validar todos los campos del formulario
+  const validarFormulario = () => {
+    let esValido = true;
+    document.querySelectorAll('#formularioPresupuesto [required]').forEach(campo => {
+      if (!validarCampo(campo)) {
+        esValido = false;
+      }
+    });
+    return esValido;
+  };
+
+  // Añadir listeners a todos los inputs para calcular en tiempo real
+  inputs.forEach(input => {
+    input.addEventListener('input', calcularPresupuesto);
+  });
+
+  // Evento de envío del formulario
+  formulario.addEventListener('submit', function(event) {
+    // Prevenir el envío por defecto
+    event.preventDefault();
+
+    // Si el formulario no es válido, mostrar alerta y detener
+    if (!validarFormulario()) {
+      alert('Por favor, corrige los errores en el formulario antes de enviar.');
+      return;
+    }
+
+    // Si todo está correcto, se puede proceder con el envío
+    alert(`Formulario enviado correctamente con un presupuesto de ${presupuestoFinalInput.value}.`);
+    // Aquí podrías añadir el código para enviar los datos a un servidor.
+    formulario.reset(); // Limpiar el formulario después de enviar
+    calcularPresupuesto(); // Resetear el presupuesto a 0
+  });
+
+  // Evento de reseteo del formulario
+  formulario.addEventListener('reset', function() {
+    // Limpiar todos los mensajes de error
+    document.querySelectorAll('.error-mensaje').forEach(div => div.textContent = '');
+    // Recalcular el presupuesto para que vuelva a 0
+    setTimeout(calcularPresupuesto, 0);
+  });
+
+  // Calcular el presupuesto inicial al cargar la página
+  calcularPresupuesto();
+});
+    </script>
+</body>
+
+</html>
